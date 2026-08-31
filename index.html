@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Snehit Raj | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+    scroll-behavior:smooth;
+}
+body{
+    background:#020617;
+    color:white;
+}
+header{
+    position:fixed;
+    top:0;
+    width:100%;
+    background:#0f172acc;
+    backdrop-filter:blur(10px);
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 8%;
+    z-index:1000;
+}
+.logo{
+    color:#38bdf8;
+    font-size:30px;
+    font-weight:bold;
+}
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:25px;
+    transition:.3s;
+}
+nav a:hover{
+    color:#38bdf8;
+}
+section{
+    padding:90px 8%;
+}
+.title{
+    text-align:center;
+    font-size:38px;
+    color:#38bdf8;
+    margin-bottom:40px;
+}
+.hero{
+    min-height:100vh;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:40px;
+    padding-top:120px;
+}
+.hero-text h1{
+    font-size:55px;
+}
+.hero-text span{
+    color:#38bdf8;
+}
+.hero-text h2{
+    color:#38bdf8;
+    height:35px;
+    margin:15px 0;
+}
+.hero-text p{
+    color:#cbd5e1;
+    max-width:500px;
+}
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:12px 28px;
+    background:#38bdf8;
+    color:white;
+    border-radius:30px;
+    text-decoration:none;
+    font-weight:600;
+    transition:.3s;
+}
+.btn:hover{
+    transform:translateY(-4px);
+    box-shadow:0 0 20px #38bdf8;
+}
+.hero img{
+    width:330px;
+    height:330px;
+    object-fit:cover;
+    border-radius:50%;
+    border:6px solid #38bdf8;
+    box-shadow:0 0 35px #38bdf8;
+}
+.social a{
+    display:inline-flex;
+    width:45px;
+    height:45px;
+    align-items:center;
+    justify-content:center;
+    border-radius:50%;
+    background:#1e293b;
+    color:#38bdf8;
+    margin-right:10px;
+    margin-top:20px;
+    font-size:20px;
+    transition:.3s;
+}
+.social a:hover{
+    background:#38bdf8;
+    color:#020617;
+}
+.card{
+    background:#111827;
+    padding:25px;
+    border-radius:20px;
+}
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+    gap:20px;
+}
+.skill,.project,.certificate,.edu,.contact-card{
+    background:#111827;
+    border-radius:20px;
+    padding:20px;
+    transition:.3s;
+}
+.skill:hover,.project:hover,.certificate:hover,.edu:hover,.contact-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 0 20px rgba(56,189,248,.3);
+}
+.skill i,.certificate i,.contact-card i{
+    font-size:35px;
+    color:#38bdf8;
+    margin-bottom:10px;
+}
+.project img{
+    width:100%;
+    border-radius:15px;
+    margin-bottom:15px;
+}
+.project h3{
+    color:#38bdf8;
+}
+.edu h3{
+    color:#38bdf8;
+}
+footer{
+    text-align:center;
+    background:#020617;
+    padding:35px;
+    color:#94a3b8;
+}
+#topBtn{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    background:#38bdf8;
+    color:white;
+    width:50px;
+    height:50px;
+    border:none;
+    border-radius:50%;
+    cursor:pointer;
+    display:none;
+}
+@media(max-width:768px){
+header{
+    flex-direction:column;
+}
+nav{
+    margin-top:10px;
+}
+.hero{
+    text-align:center;
+    justify-content:center;
+}
+.hero img{
+    width:250px;
+    height:250px;
+}
+.hero-text h1{
+    font-size:40px;
+}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">SR</div>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#certificates">Certificates</a>
+<a href="#education">Education</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero" id="home">
+
+<div class="hero-text">
+<h3>Hello, I'm</h3>
+
+<h1>Snehit <span>Raj</span></h1>
+
+<h2 id="typing"></h2>
+
+<p>
+B.Tech Computer Science Engineering student at Lovely Professional University.
+Passionate about Machine Learning, Computer Vision, Python and Problem Solving.
+</p>
+
+<a href="#contact" class="btn">Contact Me</a>
+
+<div class="social">
+<a href="#"><i class="fab fa-linkedin"></i></a>
+<a href="https://github.com/rajsnehit17"><i class="fab fa-github"></i></a>
+<a href="mailto:rajsnehit6201@gmail.com"><i class="fas fa-envelope"></i></a>
+<a href="tel:+919264445287"><i class="fas fa-phone"></i></a>
+</div>
+
+</div>
+
+<div>
+<img src="WhatsApp Image 2026-08-31 at 8.10.27 PM.jpeg" alt="Snehit Raj">
+</div>
+
+</section>
+
+<section id="about">
+<h2 class="title">About Me</h2>
+
+<div class="card">
+<p>
+I'm <b>Snehit Raj</b>, a Computer Science Engineering student at Lovely Professional University, Punjab.
+I love building Machine Learning, Computer Vision and Embedded Systems projects using Python, OpenCV and Arduino.
+</p>
+
+<br>
+
+<p><b>University :</b> Lovely Professional University</p>
+<p><b>Degree :</b> B.Tech Computer Science Engineering</p>
+<p><b>CGPA :</b> 7.78</p>
+<p><b>Location :</b> Saharsa, Bihar</p>
+
+</div>
+</section>
+
+<section id="skills">
+
+<h2 class="title">My Skills</h2>
+
+<div class="grid">
+
+<div class="skill">
+<i class="fas fa-code"></i>
+<h3>C++</h3>
+</div>
+
+<div class="skill">
+<i class="fab fa-python"></i>
+<h3>Python</h3>
+</div>
+
+<div class="skill">
+<i class="fas fa-database"></i>
+<h3>PostgreSQL</h3>
+</div>
+
+<div class="skill">
+<i class="fas fa-leaf"></i>
+<h3>MongoDB</h3>
+</div>
+
+<div class="skill">
+<i class="fab fa-github"></i>
+<h3>Git & GitHub</h3>
+</div>
+
+<div class="skill">
+<i class="fas fa-laptop-code"></i>
+<h3>VS Code</h3>
+</div>
+
+<div class="skill">
+<i class="fas fa-brain"></i>
+<h3>Machine Learning</h3>
+</div>
+
+<div class="skill">
+<i class="fas fa-camera"></i>
+<h3>OpenCV</h3>
+</div>
+
+</div>
+
+</section>
+
+<section id="projects">
+
+<h2 class="title">Projects</h2>
+
+<div class="grid">
+
+<div class="project">
+<img src="crop disease photo.png">
+<h3>Crop Disease Detection System</h3>
+<p>Python • OpenCV • Machine Learning</p>
+
+<p>
+Detects diseases in crop leaves from uploaded images using image preprocessing and Machine Learning techniques.
+</p>
+
+</div>
+
+<div class="project">
+
+<img src="portable ecg.png">
+
+<h3>Portable ECG & Heart Rate Logger</h3>
+
+<p>Arduino • ECG Sensor • Embedded C/C++</p>
+
+<p>
+Portable ECG monitoring system that records real-time heart signals and heart-rate using Arduino.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="certificates">
+
+<h2 class="title">Certificates</h2>
+
+<div class="grid">
+
+<div class="certificate">
+<i class="fas fa-award"></i>
+<h3>Oracle Data Platform Foundation Associate 2025</h3>
+</div>
+
+<div class="certificate">
+<i class="fas fa-cloud"></i>
+<h3>Oracle Cloud Infrastructure AI Foundation Associate 2025</h3>
+</div>
+
+<div class="certificate">
+<i class="fab fa-python"></i>
+<h3>Python Certification — Saylor</h3>
+</div>
+
+</div>
+
+</section>
+
+<section id="education">
+
+<h2 class="title">Education</h2>
+
+<div class="grid">
+
+<div class="edu">
+<h3>Lovely Professional University</h3>
+<p>B.Tech Computer Science Engineering</p>
+<p>CGPA : 7.78</p>
+</div>
+
+<div class="edu">
+<h3>Jawahar Navodaya Vidyalaya</h3>
+<p>Intermediate (PCM)</p>
+<p>74%</p>
+</div>
+
+<div class="edu">
+<h3>Jawahar Navodaya Vidyalaya</h3>
+<p>Matriculation</p>
+<p>84.6%</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2 class="title">Contact Me</h2>
+
+<div class="grid">
+
+<div class="contact-card">
+<i class="fas fa-envelope"></i>
+<h3>Email</h3>
+<p>rajsnehit6201@gmail.com</p>
+</div>
+
+<div class="contact-card">
+<i class="fas fa-phone"></i>
+<h3>Phone</h3>
+<p>+91 9264445287</p>
+</div>
+
+<div class="contact-card">
+<i class="fab fa-github"></i>
+<h3>GitHub</h3>
+<p>github.com/rajsnehit17</p>
+</div>
+
+<div class="contact-card">
+<i class="fab fa-linkedin"></i>
+<h3>LinkedIn</h3>
+<p>linkedin.com/in/snehit-raj</p>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<h2>Snehit Raj</h2>
+
+<p>Computer Science Student • Machine Learning Enthusiast • Python Developer</p>
+
+<a href="snehitCv.pdf" class="btn">Download CV</a>
+
+<p style="margin-top:20px;">
+© 2026 Snehit Raj | Made with HTML, CSS & JavaScript ❤️
+</p>
+
+</footer>
+
+<button id="topBtn"><i class="fas fa-arrow-up"></i></button>
+
+<script>
+
+const words=[
+"Machine Learning Enthusiast",
+"Python Developer",
+"Computer Vision Learner",
+"C++ Programmer"
+];
+
+let i=0;
+let j=0;
+let erase=false;
+
+const typing=document.getElementById("typing");
+
+function type(){
+
+if(!erase){
+
+typing.innerHTML=words[i].substring(0,j++);
+
+if(j>words[i].length){
+
+erase=true;
+
+setTimeout(type,1200);
+
+return;
+
+}
+
+}else{
+
+typing.innerHTML=words[i].substring(0,j--);
+
+if(j===0){
+
+erase=false;
+
+i=(i+1)%words.length;
+
+}
+
+}
+
+setTimeout(type,erase?60:120);
+
+}
+
+type();
+
+const topBtn=document.getElementById("topBtn");
+
+window.addEventListener("scroll",()=>{
+
+topBtn.style.display=window.scrollY>400?"block":"none";
+
+});
+
+topBtn.onclick=()=>window.scrollTo({
+
+top:0,
+
+behavior:"smooth"
+
+});
+
+</script>
+
+</body>
+</html>
